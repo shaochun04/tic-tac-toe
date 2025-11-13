@@ -25,12 +25,14 @@ public class TicTacToeTest {
     @Test
     void testVerticalWinForO() {
         TicTacToe game = new TicTacToe();
-        game.set(0,0); // X
-        game.set(1,1); // O
+
         game.set(0,1); // X
-        game.set(2,1); // O
-        game.set(0,2); // X
-        TicTacToe.GameStatus status = game.set(1,0); // O 直行勝
+        game.set(0,0); // O
+        game.set(1,1); // X
+        game.set(1,0); // O
+        game.set(2,2); // X
+        TicTacToe.GameStatus status = game.set(2,0); // O 直行勝
+
         assertEquals(TicTacToe.GameStatus.O_WINS, status);
     }
 
